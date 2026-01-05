@@ -96,7 +96,12 @@ const translations = {
         "Italy",
         "Tasmania",
         "Austratia",
-        "Japan - coming soon",
+        "Japan",
+        "Argentina",
+        "Uruguay",
+        "Argentina - Land of Fire",
+        "Iguazu Falls",
+        "Chile",
         
         "Karlskrona Maraton",
         "Bornholm",
@@ -150,7 +155,12 @@ const translations = {
         "Włochy",
         "Tasmania",
         "Austratia",
-        "Japonia - coming soon",
+        "Japonia",
+        "Argentyna",
+        "Urugwaj",
+        "Argentyna - Zemia Ognista",
+        "Wodospady Iguazu",
+        "Chile",
         
         "Karlskrona Maraton",
         "Bornholm",
@@ -204,7 +214,12 @@ const translations = {
         "Italia",
         "Tasmania",
         "Australia",
-        "Japón - muy pronto",
+        "Japón",
+        "Argentina",
+        "Uruguay",
+        "Argentina - Tierra del Fuego",
+        "Cataratas de Iguazú",
+        "Chile",
         
         "Karlskrona Maratón",
         "Bornholm",
@@ -258,7 +273,12 @@ const translations = {
         "Italie",
         "Tasmanie",
         "Australie",
-        "Japon - à venir",
+        "Japon",
+        "Argentine",
+        "Uruguay",
+        "Argentine - Terre de Feu",
+        "Chutes d'Iguazu",
+        "Chili",
         
         "Marathon de Karlskrona",
         "Bornholm",
@@ -312,7 +332,11 @@ const translations = {
         "Italia",
         "Tasmania",
         "Australia",
-        "Giappone - prossimamente",
+        "Giappone",
+        "Argentina",
+        "Uruguay",
+        "Argentina - Terra del Fuoco",
+        "Cascate di Iguazu",
         
         "Maratona di Karlskrona",
         "Bornholm",
@@ -369,6 +393,11 @@ const dots = [
     [84.45, 75.80, 5, 'australia-i-tasmania-2024',   0, 2024], // Tasmania
     [83.47, 67.52, 5, 'australia-i-tasmania-2024',   0, 2024], // Australia
     [83.59, 27.60, 4, 'japonia-japan-2025',          0, 2025], // Japan
+    [32.07, 72.38, 4, 'argentyna-BA-2026',           0, 2026], // Argentina
+    [32.28, 69.91, 4, 'urugwaj-Uruguay-2026',        0, 2026], // Uruguay
+    [31.62, 83.37, 4, 'argentyna-ziemia-ognista-2026',0,2026], // Firey Ground (Ziemia Ognista)
+    [32.74, 66.80, 4, 'wodospady-iguazu-2026',       0, 2026], // Iguazu Falls
+    [28.71, 72.98, 4, 'chile-2026',                  0, 2026], //Chile
 
     [51.44, 14.14, 1, 'karlskrona-maraton-bike-2011',            1, 2011], // Karlskrona
     [51.28, 16.03, 1, 'bornholm-2006',                           1, 2006], // Bornholm
@@ -379,6 +408,6 @@ const dots = [
 
     [51.28, 22.72, 3, 'chorwacja-croatia-2019-rejs', 2, 2019], // Cruise Croatia
     [52.84, 26.26, 3, 'grecjagreece-2013',           2, 2013], // Cruise Greece
-
+    
     [52.08, 16.66, 6, undefined, 3]
 ];

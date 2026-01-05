@@ -108,9 +108,13 @@ load_dots();
 
 
 let lit = true;
+let user = "mislawka07";
+let domain = "gmail.com";
 
 // Main function to toggle dot colors
 function main() {
+    $('#email').attr('href', 'mailto:'+user+'@'+domain);
+
     $('.dot').each(function() {
         const newColor = lit ? $(this).attr('data-color') : '#303030';
         $(this).css('background', newColor);
