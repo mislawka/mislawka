@@ -207,18 +207,42 @@ $(document).ready(function() {
         }, Math.sqrt(distance / 140)*1000, function() { 
 
         // After movement completes, start moving to another dot randomly
-        setTimeout(() => {
-            const newStart = end;
-            const newEnd = to_poland ? dom_poland : $(dom_dots[Math.floor(Math.random() * dom_dots.length)]);
+        // setTimeout(() => {
+        //     const newStart = end;
+        //     const newEnd = to_poland ? dom_poland : $(dom_dots[Math.floor(Math.random() * dom_dots.length)]);
 
-            movePlane(newStart, newEnd);
-            to_poland = !to_poland;
+        //     movePlane(newStart, newEnd);
+        //     to_poland = !to_poland;
 
-        }, 500); // Wait 0.5 seconds before next move
+        // }, 500); // Wait 0.5 seconds before next move
       });
     }
 
-    // Start moving the plane randomly between dots
-    const randomEndDot = $(dom_dots[Math.floor(Math.random() * dom_dots.length)]);
-    movePlane(dom_poland, randomEndDot);
+    let currentGroupIndex = 5;
+    let currentDotIndex = 0;
+    function flyGroup() {
+        const group = groups[currentGroupIndex];
+        
+        let targetDot;
+        if (currentDotIndex == group.length) targetDot = dom_poland;
+        else {
+            let dotId = group[currentDotIndex];
+            targetDot = $(dom_dots[dotId]);
+        }
+        console.log(`Current Dot Index: ${currentDotIndex}`);
+        if (currentDotIndex == 0) {
+            movePlane(dom_poland, targetDot);
+        } else {
+            movePlane($(dom_dots[group[currentDotIndex-1]]), targetDot);
+        }
+        currentDotIndex++;
+
+        if (currentDotIndex >= group.length) {
+            currentDotIndex = 0;
+            currentGroupIndex = Math.floor(Math.random() * groups.length);
+        }
+        setTimeout(flyGroup, 3000);
+    }
+
+    flyGroup();
 });

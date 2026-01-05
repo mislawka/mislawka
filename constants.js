@@ -31,7 +31,7 @@ const prefixes = {
     ]
 };
 
-messages = {
+const messages = {
     "en": [
         "All right reserved",
         "We use cookies to save your language preference. By continuing, you agree to this."
@@ -410,4 +410,21 @@ const dots = [
     [52.84, 26.26, 3, 'grecjagreece-2013',           2, 2013], // Cruise Greece
     
     [52.08, 16.66, 6, undefined, 3]
+];
+
+groups = [
+    [0, 3, 4],
+    [1, 2],
+    [5, 6, 7],
+    [8],
+    [9, 11],
+    [10],
+    [12],
+    [13],
+    [14, 15, 16],
+    [17],
+    [18, 19, 20, 21, 22],
+    [23, 24],
+    [25],
+    [26, 27, 28]
 ];
